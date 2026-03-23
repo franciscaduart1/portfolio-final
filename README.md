@@ -1,1 +1,3 @@
 # portfolio
+sobre mi
+habilidades
