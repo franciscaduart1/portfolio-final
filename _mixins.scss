@@ -1,0 +1,7 @@
+@mixin boton {
+  padding: 10px;
+  background-color: $color-negro;
+  color: $color-blanco;
+  border: none;
+  cursor: pointer;
+}
